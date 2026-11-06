@@ -122,6 +122,7 @@ Kirim MP4 dengan SendUserFile bila tersedia, atau beri tautannya. Sampaikan deng
 Bawaan: **Gemini TTS, suara Schedar** (`"mesin_suara": "gemini", "voice": "Schedar"`), pilihan pengguna karena lebih natural. Kuncinya di variabel `GEMINI_API_KEY`; jangan pernah menampilkannya atau menulisnya ke file.
 
 - **Hemat kuota:** paket gratis `gemini-3.8-flash-tts` hanya 10 permintaan per hari, dan sudah pernah habis. Seluruh narasi dibuat dalam **satu permintaan**, dan mengubah satu kata saja berarti satu permintaan lagi. Jadi selesaikan dan periksa naskah dulu, lalu jalankan `make.py audio` sekali saja.
+- **Server sibuk (503) tetap memotong kuota.** `tts.py` mencoba paling banyak 2 kali lalu berhenti. Jangan membungkusnya dengan loop percobaan ulang di latar belakang: pernah ada percobaan berulang yang menghabiskan kuota sehari tanpa menghasilkan audio. Kalau gagal, beri tahu pengguna dan coba lagi nanti.
 - **Kata asing:** tulis dengan ejaan aslinya tanpa ejaan bunyi: `{ "s": "Dunning-Kruger Effect." }`. Angka tetap ditulis sebagai kata.
 - **Tawa:** pengguna menilai tawa di setiap kesempatan terlalu banyak. Pakai `<chuckle>` atau `<laugh>` hanya di momen yang benar-benar lucu, biasanya **satu kali per video**, dan tidak sama sekali kalau tidak ada yang lucu. `tts.py` menolak naskah dengan lebih dari 2 tawa.
 - **Jeda dan desah:** `<short pause>` dan `<sigh>` boleh seperlunya. Semua tag tidak tampil di layar.

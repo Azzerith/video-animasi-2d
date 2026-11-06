@@ -205,7 +205,8 @@ def run_gemini():
             split_narration(lines)  # redo the cutting without another request
         return
     check_opening()  # only when a request is about to be spent
-    for attempt in range(4):
+    # a failed request (e.g. 503 "high demand") still costs quota on the free tier, so try twice at most and then stop
+    for attempt in range(2):
         try:
             gemini_all(lines)
             open("build/narasi.key", "w", encoding="utf-8").write(key)
@@ -215,8 +216,8 @@ def run_gemini():
             if e.code in (400, 401, 403) or "per day" in detail:
                 raise SystemExit(f"Gemini menolak permintaan ({e.code}): {detail}")
             print(f"Gemini {e.code}, mencoba lagi: {detail[:150]}")
-            time.sleep(30 * (attempt + 1))
-    raise SystemExit("Gemini gagal setelah beberapa percobaan.")
+            time.sleep(180)
+    raise SystemExit("Gemini gagal 2 kali (server sibuk). Berhenti agar kuota tidak terbuang; coba lagi nanti, dan jangan pakai loop percobaan ulang.")
 
 
 def main():
