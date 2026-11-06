@@ -1,0 +1,118 @@
+{
+  "mesin_suara": "gemini",
+  "voice": "Schedar",
+  "mood": "misteri",
+  "bpm": 84,
+  "scenes": [
+    {
+      "id": "pembuka",
+      "energi": 0.55,
+      "sfx": [
+        "rain"
+      ],
+      "lines": [
+        {
+          "gaya": "tanya",
+          "chunks": [
+            {
+              "s": "Kok bisa",
+              "h": [],
+              "c": "yellow"
+            },
+            {
+              "s": "hal sekecil itu?",
+              "h": [
+                "SEKECIL"
+              ],
+              "c": "yellow"
+            }
+          ]
+        },
+        {
+          "gaya": "hangat",
+          "chunks": [
+            {
+              "s": "Bayangkan kamu",
+              "h": [
+                "KAMU"
+              ],
+              "c": "cyan"
+            },
+            {
+              "s": "ada di sini.",
+              "h": [],
+              "c": "cyan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "angka",
+      "energi": 0.85,
+      "sfx": [
+        "hantam"
+      ],
+      "lines": [
+        {
+          "gaya": "cerita",
+          "jeda": 0.3,
+          "chunks": [
+            {
+              "s": "Dan ini pernah terjadi.",
+              "h": [
+                "TERJADI."
+              ],
+              "c": "yellow"
+            }
+          ]
+        },
+        {
+          "gaya": "antusias",
+          "chunks": [
+            {
+              "s": "Dua puluh lima persen.",
+              "d": "25 PERSEN.",
+              "h": [
+                "25",
+                "PERSEN."
+              ],
+              "c": "orange"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "penutup",
+      "energi": 0.4,
+      "lines": [
+        {
+          "gaya": "hangat",
+          "chunks": [
+            {
+              "s": "Sekarang kamu tahu.",
+              "h": [
+                "TAHU."
+              ],
+              "c": "lime"
+            }
+          ]
+        },
+        {
+          "gaya": "tanya",
+          "chunks": [
+            {
+              "s": "Next, kita bahas apa lagi?",
+              "d": "NEXT, KITA BAHAS APA LAGI?",
+              "h": [
+                "NEXT,"
+              ],
+              "c": "yellow"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,465 @@
+{
+ "mesin_suara": "gemini",
+ "voice": "Schedar",
+ "mood": "misteri",
+ "bpm": 84,
+ "scenes": [
+  {
+   "id": "tanya",
+   "energi": 0.55,
+   "lines": [
+    {
+     "gaya": "tanya",
+     "chunks": [
+      {
+       "s": "Kenapa ya,",
+       "h": [],
+       "c": "yellow"
+      },
+      {
+       "s": "yang baru belajar seminggu,",
+       "h": [
+        "SEMINGGU,"
+       ],
+       "c": "yellow"
+      },
+      {
+       "s": "sering ngerasa paling jago?",
+       "h": [
+        "JAGO?"
+       ],
+       "c": "orange"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saham",
+   "energi": 0.45,
+   "lines": [
+    {
+     "gaya": "hangat",
+     "chunks": [
+      {
+       "s": "Bayangin kamu",
+       "h": [
+        "KAMU"
+       ],
+       "c": "cyan"
+      },
+      {
+       "s": "baru nonton tiga video soal saham.",
+       "d": "BARU NONTON 3 VIDEO SOAL SAHAM.",
+       "h": [
+        "3",
+        "VIDEO"
+       ],
+       "c": "yellow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ajar",
+   "energi": 0.55,
+   "lines": [
+    {
+     "gaya": "antusias",
+     "chunks": [
+      {
+       "s": "Kamu langsung ngerasa ngerti segalanya,",
+       "h": [
+        "SEGALANYA,"
+       ],
+       "c": "orange"
+      },
+      {
+       "s": "terus ngajarin om kamu,",
+       "h": [
+        "NGAJARIN"
+       ],
+       "c": "cyan"
+      },
+      {
+       "s": "yang udah main dua puluh tahun.",
+       "d": "YANG UDAH MAIN 20 TAHUN.",
+       "h": [
+        "20",
+        "TAHUN."
+       ],
+       "c": "yellow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rugi",
+   "energi": 0.7,
+   "sfx": [
+    "hantam"
+   ],
+   "lines": [
+    {
+     "gaya": "hangat",
+     "chunks": [
+      {
+       "s": "Pas rugi beneran,",
+       "h": [
+        "RUGI"
+       ],
+       "c": "red"
+      },
+      {
+       "s": "baru deh sadar,",
+       "h": [
+        "SADAR,"
+       ],
+       "c": "yellow"
+      },
+      {
+       "s": "ternyata belum ngerti apa-apa.",
+       "h": [
+        "BELUM"
+       ],
+       "c": "red"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "istilah",
+   "energi": 0.6,
+   "lines": [
+    {
+     "gaya": "cerita",
+     "chunks": [
+      {
+       "s": "Nah, inilah yang namanya",
+       "h": [],
+       "c": "cyan"
+      },
+      {
+       "s": "Dunning-Kruger Effect.",
+       "h": [
+        "DUNNING-KRUGER",
+        "EFFECT."
+       ],
+       "c": "yellow"
+      }
+     ]
+    },
+    {
+     "gaya": "cerita",
+     "chunks": [
+      {
+       "s": "Orang yang kemampuannya masih rendah,",
+       "h": [
+        "RENDAH,"
+       ],
+       "c": "orange"
+      },
+      {
+       "s": "cenderung nilai dirinya terlalu tinggi,",
+       "h": [
+        "TINGGI,"
+       ],
+       "c": "red"
+      },
+      {
+       "s": "karena belum tahu",
+       "h": [],
+       "c": "cyan"
+      },
+      {
+       "s": "apa yang belum dia tahu.",
+       "h": [
+        "BELUM"
+       ],
+       "c": "cyan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lemon",
+   "energi": 0.55,
+   "lines": [
+    {
+     "gaya": "cerita",
+     "chunks": [
+      {
+       "s": "Asal mulanya dari kisah nyata, lho.",
+       "h": [
+        "NYATA,"
+       ],
+       "c": "yellow"
+      }
+     ]
+    },
+    {
+     "gaya": "cepat",
+     "chunks": [
+      {
+       "s": "Tahun sembilan belas sembilan puluh lima,",
+       "d": "TAHUN 1995,",
+       "h": [
+        "1995,"
+       ],
+       "c": "yellow"
+      },
+      {
+       "s": "McArthur Wheeler",
+       "h": [
+        "MCARTHUR",
+        "WHEELER"
+       ],
+       "c": "cyan"
+      },
+      {
+       "s": "ngerampok dua bank di Pittsburgh,",
+       "h": [
+        "BANK"
+       ],
+       "c": "red"
+      },
+      {
+       "s": "tanpa topeng.",
+       "h": [
+        "TANPA",
+        "TOPENG."
+       ],
+       "c": "orange"
+      }
+     ]
+    },
+    {
+     "gaya": "antusias",
+     "chunks": [
+      {
+       "s": "Mukanya cuma diolesin air lemon,",
+       "h": [
+        "LEMON,"
+       ],
+       "c": "yellow"
+      },
+      {
+       "s": "karena dia yakin",
+       "h": [
+        "YAKIN"
+       ],
+       "c": "orange"
+      },
+      {
+       "s": "itu bikin dia nggak kelihatan di kamera.",
+       "h": [
+        "KAMERA."
+       ],
+       "c": "cyan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kamera",
+   "energi": 0.75,
+   "lines": [
+    {
+     "gaya": "hangat",
+     "chunks": [
+      {
+       "s": "<laugh> Ya, jelas ketangkep.",
+       "d": "YA, JELAS KETANGKEP.",
+       "h": [
+        "KETANGKEP."
+       ],
+       "c": "red"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uji",
+   "energi": 0.65,
+   "sfx": [
+    "hantam"
+   ],
+   "lines": [
+    {
+     "gaya": "cerita",
+     "chunks": [
+      {
+       "s": "Tahun sembilan belas sembilan puluh sembilan,",
+       "d": "TAHUN 1999,",
+       "h": [
+        "1999,"
+       ],
+       "c": "yellow"
+      },
+      {
+       "s": "David Dunning dan Justin Kruger",
+       "h": [
+        "DUNNING",
+        "KRUGER"
+       ],
+       "c": "cyan"
+      },
+      {
+       "s": "nguji sekelompok mahasiswa.",
+       "h": [
+        "MAHASISWA."
+       ],
+       "c": "cyan"
+      }
+     ]
+    },
+    {
+     "gaya": "antusias",
+     "chunks": [
+      {
+       "s": "Yang nilainya paling rendah",
+       "h": [
+        "RENDAH"
+       ],
+       "c": "red"
+      },
+      {
+       "s": "ada di persentil dua belas,",
+       "d": "ADA DI PERSENTIL 12,",
+       "h": [
+        "12,"
+       ],
+       "c": "red"
+      },
+      {
+       "s": "tapi ngira dirinya di persentil enam puluh dua.",
+       "d": "TAPI NGIRA DI PERSENTIL 62.",
+       "h": [
+        "62."
+       ],
+       "c": "yellow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lurus",
+   "energi": 0.3,
+   "lines": [
+    {
+     "gaya": "cerita",
+     "chunks": [
+      {
+       "s": "Tapi ini bukan berarti",
+       "h": [
+        "BUKAN"
+       ],
+       "c": "red"
+      },
+      {
+       "s": "orang yang kurang bisa itu sombong, ya.",
+       "h": [
+        "SOMBONG,"
+       ],
+       "c": "orange"
+      }
+     ]
+    },
+    {
+     "gaya": "cerita",
+     "chunks": [
+      {
+       "s": "Sebagian peneliti bahkan bilang,",
+       "h": [
+        "PENELITI"
+       ],
+       "c": "cyan"
+      },
+      {
+       "s": "efek ini sebagian cuma",
+       "h": [],
+       "c": "cyan"
+      },
+      {
+       "s": "pengaruh cara hitungnya.",
+       "h": [
+        "HITUNGNYA."
+       ],
+       "c": "yellow"
+      }
+     ]
+    },
+    {
+     "gaya": "hangat",
+     "chunks": [
+      {
+       "s": "Dan kita semua bisa kena,",
+       "h": [
+        "SEMUA"
+       ],
+       "c": "lime"
+      },
+      {
+       "s": "di bidang yang belum kita kuasai.",
+       "h": [
+        "BELUM"
+       ],
+       "c": "yellow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "energi": 0.4,
+   "lines": [
+    {
+     "gaya": "hangat",
+     "chunks": [
+      {
+       "s": "Jadi, kalau lagi ngerasa paling jago,",
+       "h": [
+        "JAGO,"
+       ],
+       "c": "orange"
+      },
+      {
+       "s": "jangan-jangan,",
+       "h": [],
+       "c": "yellow"
+      },
+      {
+       "s": "kamu baru mulai.",
+       "h": [
+        "MULAI."
+       ],
+       "c": "lime"
+      }
+     ]
+    },
+    {
+     "gaya": "tanya",
+     "chunks": [
+      {
+       "s": "Next, kita bahas apa lagi?",
+       "d": "NEXT, KITA BAHAS APA LAGI?",
+       "h": [
+        "NEXT,"
+       ],
+       "c": "yellow"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "musik": 0.85
+}
